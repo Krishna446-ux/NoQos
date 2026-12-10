@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #f1f5f9;
+    color: #172033;
+    font: 16px/1.5 system-ui, sans-serif
+}
+
+main {
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 0 20px
+}
+
+header,
+.item,
+.total,
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px
+}
+
+.brand {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px
+}
+
+.status,
+footer,
+.muted {
+    color: #526176;
+    font-size: 14px
+}
+
+h1 {
+    font-size: clamp(26px, 5vw, 40px);
+    margin: 30px 0 0
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin: 24px 0
+}
+
+nav span {
+    padding: 10px 4px;
+    border-bottom: 3px solid #cbd5e1;
+    font-size: 13px;
+    text-align: center
+}
+
+nav .active {
+    border-color: #2563eb;
+    color: #1d4ed8;
+    font-weight: 700
+}
+
+.panel {
+    background: white;
+    padding: 28px;
+    border: 1px solid #dbe3ed;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px #1720330a
+}
+
+h2 {
+    margin-top: 0
+}
+
+.item {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px 0
+}
+
+.item p {
+    margin: 4px 0;
+    color: #526176
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    background: #1d4ed8;
+    color: white;
+    padding: 11px 18px;
+    font: inherit;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: not-allowed
+}
+
+.secondary,
+.quantity button {
+    background: #e2e8f0;
+    color: #172033
+}
+
+.total {
+    margin: 24px 0;
+    padding: 16px 0;
+    border-top: 1px solid #e2e8f0;
+    font-size: 18px
+}
+
+label {
+    display: block;
+    margin: 16px 0;
+    font-weight: 600
+}
+
+input:not([type=radio]) {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab8ca;
+    border-radius: 8px;
+    font: inherit;
+    margin-top: 6px
+}
+
+.option {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 14px;
+    border: 1px solid #dbe3ed;
+    border-radius: 8px
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px
+}
