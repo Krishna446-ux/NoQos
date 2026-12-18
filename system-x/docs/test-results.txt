@@ -1,0 +1,23 @@
+$ npm test
+
+> system-x@1.0.0 test
+> jest --runInBand
+
+PASS tests/api.test.js
+  System X API (simple tests)
+    ✓ GET /api/branches returns the three branches
+    ✓ GET /api/branches/:id/inventory returns inventory (cache miss then hit)
+    ✓ GET /api/branches/:id/inventory returns 400 for invalid branch ID
+    ✓ POST /api/branches/:id/inventory/batch updates inventory and invalidates cache
+    ✓ POST /api/branches/:id/inventory/batch returns 400 for invalid payload
+    ✓ POST /api/branches/:id/inventory/batch returns 404 for unknown product (transaction rolls back)
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        0.388 s
+Ran all test suites.
+
+Notes:
+- Tests use simple fake MySQL pool/cache objects.
+- No running MySQL or Redis server is required for tests.
